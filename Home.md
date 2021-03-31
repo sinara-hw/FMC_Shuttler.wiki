@@ -1,3 +1,11 @@
+# Shuttler 
+
+16-ch, 125 MSPS DAC in FMC form factor
+
+Design files (schematics, PCB layouts, BOMs) can be found at [Shuttler/releases](https://github.com/sinara-hw/Shuttler/releases).
+
+## Overview
+
 Shuttler is a medium-speed DAC card targeted for ion trap "dc" electrode applications.  Design goals are as follows:
 
 - High dc resolution (~18 bits) for trap electrode bias. 

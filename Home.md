@@ -19,4 +19,4 @@ Draft target specs:
 - 16 channels per card
 - Differential analog output (+/-5 V differential) via COTS connector with shielded impedance-matched pairs (mini-SAS HD)
 
-[Old, depreciated wiki page](https://github.com/sinara-hw/meta/wiki/Shuttler)
+[Old, deprecated wiki page](https://github.com/sinara-hw/meta/wiki/Shuttler)

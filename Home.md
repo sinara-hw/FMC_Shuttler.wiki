@@ -13,7 +13,7 @@ Shuttler is a medium-speed DAC card targeted for ion trap "dc" electrode applica
 - Enough channels in single rack-mount unit to run an ion trap with state-of-the-art electrode count (~200 electrodes).
 
 Current design specifications:
-- AD9117 DACs @ 125 MSPS
+- AD9117 DACs (14 bits @ 125 MSPS, <1 LSB DNL)
 - Resolution above 14 bits to be accomplished with dithering or sigma-delta modulation
 - DACs on LPC FMC mezzanine card
 - 16 channels per card

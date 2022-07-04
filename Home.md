@@ -15,7 +15,7 @@ Shuttler is a medium-speed DAC card targeted for ion trap "dc" electrode applica
 Current design specifications:
 - AD9117 DACs (14 bits @ 125 MSPS, <1 LSB DNL)
 - Resolution above 14 bits to be accomplished with dithering or sigma-delta modulation
-- DACs on LPC FMC mezzanine card
+- DACs on HPC FMC mezzanine card
 - 16 channels per card
 - Differential analog output (+/-5 V differential) via COTS connector with shielded impedance-matched pairs (mini-SAS HD)
 - Remote analog front-end (AFE) board converts differential signals on mini-SAS HD cables to single-ended, provides additional gain/filtering as desired

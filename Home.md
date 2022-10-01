@@ -27,4 +27,6 @@ Analog front-end board:
 - Onboard 24-bit ADC (enables periodic calibration of output voltages, communication with FPGA on FMC carrier board via mini-SAS HD side channels)
 - Relays to enable amplifier outputs to be disconnected from output connector of AFE board.  This enables the DAC/AFE electronics to be disconnected from the ion trap (voltage is maintained by capacitors on the ion trap) so that the DACs can be calibrated when ions are trapped.  
 
+![](https://user-images.githubusercontent.com/4325054/171913878-b476ec16-f41f-475d-afb2-80abaeac314e.jpg)
+
 [Old, deprecated wiki page](https://github.com/sinara-hw/meta/wiki/Shuttler)
